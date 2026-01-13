@@ -1,0 +1,30 @@
+.text-type {
+    display: inline-block;
+}
+
+.text-type__cursor {
+    display: inline-block;
+    margin-left: 1px;
+    width: 2px;
+    height: 1.2em;
+    background-color: currentColor;
+    /* Matches text color */
+    vertical-align: text-bottom;
+    animation: cursor-blink 1s step-end infinite;
+}
+
+@keyframes cursor-blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.text-type__cursor--hidden {
+    display: none;
+}
